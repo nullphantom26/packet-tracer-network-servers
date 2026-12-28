@@ -17,8 +17,11 @@ Build a service, follow a client request and verify what the client receives. Ea
 
 ## Learning path
 
-[DHCP](dhcp/) → [DNS](dns/) → [HTTP/HTTPS](HTTP-HTTPS-Server/) → [FTP](FTP-Server/) → Email → TFTP → NTP
+[DHCP](dhcp/) → [DNS](dns/) → [HTTP/HTTPS](HTTP-HTTPS-Server/) → [FTP](FTP-Server/) → Mail Server → Integrated Server Network
 
-Choose a guide. Use a blank Packet Tracer project and save your own configuration at the end.
+### Remaining practicals
+
+- [ ] **05 · Mail Server** — Send mail with SMTP and retrieve it with POP3.
+- [ ] **06 · Integrated Server Network** — Connect clients through a router and verify DHCP, DNS, HTTP/HTTPS, FTP and mail services together.
 
 **Ayush Jakhmola** · [GitHub](https://github.com/nullphantom26)
