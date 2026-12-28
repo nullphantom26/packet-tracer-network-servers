@@ -8,6 +8,7 @@ Build a service, follow a client request and verify what the client receives. Ea
 |---|---|---|
 | [01 · DHCP](dhcp/) | One server, one switch and two clients | How does PC0 get an IPv4 address before it can send a ping? |
 | [02 · DNS](dns/) | Separate DNS and web servers with two clients | Why does PC0 ask .2 for a website hosted on .3? |
+| [03 · HTTP and HTTPS](HTTP-HTTPS-Server/) | Host a custom page and trace TCP connections | What changes between ports 80 and 443, and what happens when HTTP stops? |
 
 [Start with DHCP →](dhcp/)
 
@@ -15,8 +16,8 @@ Build a service, follow a client request and verify what the client receives. Ea
 
 ## Learning path
 
-[DHCP](dhcp/) → [DNS](dns/) → HTTP/HTTPS → FTP → Email → TFTP → NTP
+[DHCP](dhcp/) → [DNS](dns/) → [HTTP/HTTPS](HTTP-HTTPS-Server/) → FTP → Email → TFTP → NTP
 
-Open either guide. Use a blank Packet Tracer project and save your own configuration at the end.
+Choose a guide. Use a blank Packet Tracer project and save your own configuration at the end.
 
 **Ayush Jakhmola** · [GitHub](https://github.com/nullphantom26)
