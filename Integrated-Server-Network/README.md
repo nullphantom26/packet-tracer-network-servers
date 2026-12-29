@@ -109,7 +109,6 @@ nslookup mail.nullphantom.test
 
 ![PC0 and PC1 display the same page over different protocols](images/11-web-access-verification.webp)
 
-![Mail server domain confirmed for the later email test](images/11b-mail-domain-confirmation.webp)
 
 ## 12–13 · Access FTP by name
 
