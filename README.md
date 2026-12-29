@@ -11,6 +11,7 @@ Build a service, follow a client request and verify what the client receives. Ea
 | [03 · HTTP and HTTPS](HTTP-HTTPS-Server/) | Host a custom page and trace TCP connections | What changes between ports 80 and 443, and what happens when HTTP stops? |
 | [04 · FTP](FTP-Server/) | Transfer a file between two clients through a server | Why can a student download a file but not upload it? |
 | [05 · Mail Server](Mail-Server/) | Exchange messages over SMTP and POP3 | What happens to new mail when POP3 stops? |
+| [06 · Integrated Server Network](Integrated-Server-Network/) | Connect four clients to five servers through R1 | How does DHCP cross a router, and what breaks if the server link goes down? |
 
 [Start with DHCP →](dhcp/)
 
@@ -18,10 +19,7 @@ Build a service, follow a client request and verify what the client receives. Ea
 
 ## Learning path
 
-[DHCP](dhcp/) → [DNS](dns/) → [HTTP/HTTPS](HTTP-HTTPS-Server/) → [FTP](FTP-Server/) → [Mail Server](Mail-Server/) → Integrated Server Network
+[DHCP](dhcp/) → [DNS](dns/) → [HTTP/HTTPS](HTTP-HTTPS-Server/) → [FTP](FTP-Server/) → [Mail Server](Mail-Server/) → [Integrated Server Network](Integrated-Server-Network/)
 
-### Remaining practical
-
-- [ ] **06 · Integrated Server Network** — Connect clients through a router and verify DHCP, DNS, HTTP/HTTPS, FTP and mail services together.
 
 **Ayush Jakhmola** · [GitHub](https://github.com/nullphantom26)
